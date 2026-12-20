@@ -79,3 +79,16 @@ logistics-operations-analytics/
 ## Disclaimer
 
 This is an educational portfolio project based on synthetic data. It does not contain confidential company or customer information.
+## Project Files
+
+- [Excel Analysis Report](reports/logistics_operations_analysis.xlsx)
+- [Analytical Findings](analysis/findings.md)
+- [Power Query Documentation](power-query/transformation-steps.md)
+
+## Screenshots
+
+![Source Data](screenshots/01_source_data.png)
+
+![Status Analysis](screenshots/02_status_analysis.png)
+
+![Regional Analysis](screenshots/03_region_analysis.png)
