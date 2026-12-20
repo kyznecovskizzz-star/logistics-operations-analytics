@@ -1,14 +1,26 @@
 # Analytical Findings
 
-## 1. Project Scope
+## 1. Project Overview
 
-The analysis focuses on unclaimed cargo and its storage duration across logistics regions and operational statuses.
+This project analyzes unclaimed cargo in logistics operations using Microsoft Excel and Power Query.
 
 The dataset contains 1,500 educational records.
 
-## 2. Storage Duration
+The objective is to identify long-stored cargo, evaluate operational statuses, compare logistics regions and identify areas requiring management attention.
 
-The analysis identified the following distribution:
+## 2. Data Quality Assessment
+
+The initial data validation identified:
+
+- 10 records with missing cargo status.
+- 8 records with missing regional information.
+- 6 completely empty rows identified during data preparation.
+- 3 records with invalid storage duration values.
+- Duplicate records requiring validation.
+
+Missing values were considered during the analysis rather than silently treated as valid categories.
+
+## 3. Storage Duration Analysis
 
 | Storage period | Cargo count |
 |---|---:|
@@ -22,7 +34,7 @@ The majority of cargo records belong to the over-90-day category.
 
 This indicates a significant concentration of long-stored cargo.
 
-## 3. Status Analysis
+## 4. Operational Status Analysis
 
 | Status | Cargo count | Over 90 days |
 |---|---:|---:|
@@ -30,12 +42,15 @@ This indicates a significant concentration of long-stored cargo.
 | Customer notification | 494 | 74.49% |
 | Cannot be disposed of | 188 | 77.66% |
 | Available for disposal | 364 | 73.08% |
+| Missing status | 10 | 80.00% |
 
-The Customer Notification status represents the largest group, with 494 records.
+Customer notification represents the largest group, with 494 records.
 
-The Cannot Be Disposed of status has the highest proportion of cargo stored for more than 90 days.
+Cannot be disposed of has the highest proportion of cargo stored for more than 90 days among the four named operational statuses.
 
-## 4. Regional Analysis
+Records with missing status should be investigated separately.
+
+## 5. Regional Analysis
 
 Share of cargo stored for more than 90 days:
 
@@ -49,12 +64,15 @@ Share of cargo stored for more than 90 days:
 | Siberia | 73.40% |
 | Volga | 67.95% |
 | Far East | 71.72% |
+| Missing region | 75.00% |
 
-The North-West region has the highest share of cargo stored for more than 90 days.
+The North-West region has the highest share of cargo stored for more than 90 days among the named regions.
 
 The Central and Ural regions also demonstrate relatively high values.
 
-## 5. Business Recommendations
+Regional percentages are calculated using records with the corresponding regional classification.
+
+## 6. Business Recommendations
 
 Based on the findings, the following actions may be considered:
 
@@ -63,9 +81,16 @@ Based on the findings, the following actions may be considered:
 3. Review operational procedures for cargo that cannot be disposed of.
 4. Improve monitoring of storage duration.
 5. Introduce regular reporting to track operational performance.
+6. Investigate records with missing status or regional information.
 
-## 6. Conclusion
+## 7. Conclusion
 
-The analysis demonstrates how Excel and Power Query can be used to transform raw operational data into structured analytical information.
+The analysis demonstrates how Excel and Power Query can transform raw operational data into structured analytical information.
 
 The findings help identify areas requiring additional attention and support data-driven operational decisions.
+
+## 8. Project Limitations
+
+This is an educational project based on synthetic data.
+
+The results demonstrate analytical methods and should not be interpreted as actual company performance indicators.
